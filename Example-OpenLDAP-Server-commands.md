@@ -57,3 +57,9 @@ OLD_PWD=admin
 
 ldappasswd -h localhost -p 389 -x -D "cn=admin,dc=my,dc=company,dc=com" -w "${OLD_PWD}" -a "${OLD_PWD}" -s "${NEW_PWD}"
 ```
+
+## Check Admin user and authenticate
+
+```shell
+ldapwhoami -vvv -H ldap://localhost -D "cn=admin,dc=example,dc=com" -x -W
+```
